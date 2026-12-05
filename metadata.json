@@ -1,0 +1,6 @@
+{
+  "name": "نوت‌بوک زنده | پادکست تعاملی فارسی",
+  "description": "دستیار پژوهشی و استودیوی پادکست دونفره زنده به زبان فارسی با قابلیت ورود لحظه‌ای به گفتگو و هدایت بحث توسط Gemini 4 Live",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
